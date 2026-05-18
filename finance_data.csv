@@ -1,0 +1,41 @@
+Date,Category,Description,Amount
+2026-05-18,Income,Salary,150.75
+2026-05-18,Income,"First time Payment",2500.0
+2026-03-16,Income,Salary,600.0
+2026-05-19,Expense,Software Subscription,49.99
+2026-05-20,Expense,Office Supplies,120.45
+2026-05-22,Expense,Marketing Ads,350.00
+2026-05-25,Income,Freelance Project,850.00
+2026-05-28,Expense,Utilities,215.30
+2026-06-01,Expense,Rent,1200.00
+2026-06-03,Expense,Travel & Meals,88.50
+2026-06-15,Income,Consulting Fee,450.00
+2026-06-16,Income,Salary,600.00
+2026-06-20,Expense,Hardware Upgrade,650.00
+2026-06-22,Expense,Internet Service,85.00
+2026-06-25,Income,Stock Dividend,142.50
+2026-06-28,Expense,Client Dinner,135.20
+2026-07-01,Expense,Office Rent,1200.00
+2026-07-02,Expense,Cloud Hosting,115.00
+2026-07-05,Income,Freelance Design,700.00
+2026-07-10,Expense,Bookkeeping Software,29.99
+2026-07-15,Income,Monthly Retainer,1500.00
+2026-07-16,Income,Salary,600.00
+2026-07-18,Expense,Office Snacks,42.15
+2026-07-20,Expense,Domain Renewal,14.99
+2026-07-22,Expense,LinkedIn Premium,59.99
+2026-07-26,Income,Online Course Sale,45.00
+2026-07-29,Expense,Electricity Bill,188.40
+2026-08-01,Expense,Office Rent,1200.00
+2026-08-03,Expense,Gym Membership,60.00
+2026-08-05,Income,Affiliate Commission,320.10
+2026-08-08,Expense,Coffee & Co-working,24.50
+2026-08-12,Expense,Legal Consultation,250.00
+2026-08-15,Income,Consulting Fee,900.00
+2026-08-16,Income,Salary,600.00
+2026-08-18,Expense,SaaS Automation Tool,39.00
+2026-08-21,Expense,Printer Ink & Paper,75.60
+2026-08-24,Income,Freelance Writing,400.00
+2026-08-27,Expense,Phone Bill,70.00
+2026-08-30,Expense,Conference Ticket,299.00
+2026-09-01,Expense,Office Rent,1200.00
